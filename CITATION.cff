@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code or the audit, please cite the paper below."
+title: "Phantom Fairness: reproducible audit code"
+type: software
+license: MIT
+repository-code: "https://github.com/Krutarth007/phantom-fairness"
+authors:
+  - family-names: Patel
+    given-names: Krutarth
+    orcid: "https://orcid.org/0009-0002-8748-8098"
+  - family-names: Beedala
+    given-names: Phanindra
+  - family-names: Vora
+    given-names: Darshit
+  - family-names: Mehta
+    given-names: Harshil
+keywords:
+  - algorithmic fairness
+  - label noise
+  - chest radiograph
+  - medical imaging
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Phantom Fairness: A Reproducible Audit of How Automatically Extracted Labels Can Conceal Demographic Disparities in Chest Radiograph Classifiers"
+  authors:
+    - family-names: Patel
+      given-names: Krutarth
+      orcid: "https://orcid.org/0009-0002-8748-8098"
+    - family-names: Beedala
+      given-names: Phanindra
+    - family-names: Vora
+      given-names: Darshit
+    - family-names: Mehta
+      given-names: Harshil
+  journal: "Journal of the Oman Medical Association"
+  volume: 3
+  issue: 2
+  start: 35
+  year: 2026
+  doi: "10.3390/joma3020035"
+  url: "https://www.mdpi.com/2813-8759/3/2/35"
