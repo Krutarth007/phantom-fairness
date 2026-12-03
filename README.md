@@ -15,7 +15,7 @@ kind of label noise is responsible.
 >
 > - **Paper (open access):** https://www.mdpi.com/2813-8759/3/2/35
 > - **Preprint (medRxiv):** https://doi.org/10.64898/2026.10.03.26364646
-> - **Plain-language summary (Medium):** [paste your Medium story link here]
+> - **Plain-language summary (Medium):** https://medium.com/@krutarthpatel1997/phantom-fairness-a-fairness-audit-is-only-as-good-as-its-labels-7f29b82a3d35
 >
 > If you use this code or the audit, please cite the paper (see [Citation](#citation)).
 
